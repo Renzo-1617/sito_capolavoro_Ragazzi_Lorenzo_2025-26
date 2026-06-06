@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galleria</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="introduzione.html">Introduzione</a>
+    <a href="laboratori.html">Laboratori</a>
+    <a href="spettacolo.html">Spettacolo</a>
+    <a href="galleria.html">Galleria</a>
+    <a href="riflessioni.html">Riflessioni</a>
+</nav>
+
+<main>
+
+<h1 class="page-title fade-in">
+    Galleria Fotografica
+</h1>
+
+<p class="gallery-description fade-in">
+    Alcuni momenti delle prove, dei laboratori e dello spettacolo finale.
+</p>
+
+<div class="carousel fade-in">
+
+    <img id="mainImage"
+         src="img/foto1.jpg"
+         alt="Foto teatro">
+
+</div>
+
+<p id="caption" class="caption">
+    Prime attività del laboratorio teatrale.
+</p>
+
+<div class="controls">
+
+    <button onclick="prevImage()">
+        ⬅ Precedente
+    </button>
+
+    <button onclick="nextImage()">
+        Successiva ➡
+    </button>
+
+</div>
+
+<div class="thumbnails">
+
+    <img src="img/foto1.jpg" onclick="setImage(0)">
+    <img src="img/foto2.jpg" onclick="setImage(1)">
+    <img src="img/foto3.jpg" onclick="setImage(2)">
+    <img src="img/foto4.jpg" onclick="setImage(3)">
+    <img src="img/foto5.jpg" onclick="setImage(4)">
+    <img src="img/foto6.jpg" onclick="setImage(5)">
+
+</div>
+
+</main>
+
+<footer>
+    <p>Lorenzo Ragazzi</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
